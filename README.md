@@ -35,6 +35,8 @@ The MCP interface does not expose tools for changing your Steam account or purch
 
 ### Requirements
 
+The server and plugin manifest both declare version `0.1.0`.
+
 - Docker Engine with Docker Compose
 - A domain served over HTTPS, with a reverse proxy in front of the app
 - A [Steam Web API key](https://steamcommunity.com/dev/apikey)
@@ -134,3 +136,5 @@ src/steam_companion/   providers, application services, MCP registration, and we
 tests/                 service, MCP contract, security, cache, and persistence tests
 deploy/                example reverse-proxy configuration
 ```
+
+Maintainer: [cyberianin](https://github.com/cyberianin).
